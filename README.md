@@ -19,7 +19,7 @@ pnpm test:ci    # run every chapter's tests headless (needs dev:ci running)
 
 - No `twd()` Vite plugin: it only applies to `vp dev`. `src/main.ts` calls
   `initTWD` from `twd-js/bundled` unconditionally, following the
-  [manual setup](https://twd.dev/getting-started#manual-setup-for-non-vite-projects).
+  [manual setup](https://twd.dev/frameworks#without-vite).
 - No `removeMockServiceWorker()`: the mocking chapters need `mock-sw.js` in
   `dist/`. `pnpm sw` copies it into `public/` before every dev run and build.
 - Host at a domain root (a subdomain is fine). `twd.visit()` and the service

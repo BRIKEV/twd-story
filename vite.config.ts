@@ -6,7 +6,7 @@ import istanbul from 'vite-plugin-istanbul'
 
 // No twd() plugin here on purpose: it only applies to `vp dev`, and this site
 // ships the sidebar and its tests to production. TWD is wired by hand in
-// src/main.ts instead (https://twd.dev/getting-started#manual-setup-for-non-vite-projects).
+// src/main.ts instead (https://twd.dev/frameworks#without-vite).
 // For the same reason there is no removeMockServiceWorker(): the mocking
 // chapters need public/mock-sw.js in the deployed build.
 export default defineConfig({
