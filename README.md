@@ -74,7 +74,7 @@ or 402 is treated as the server talking.
 | 0   | `/`           | Meets the sidebar                                                                       |
 | 1   | `/first-test` | Runs one test that types "hello" into a list                                            |
 | 2   | `/speed`      | Sets Speed to Slow and watches a longer test                                            |
-| 3   | `/automate`   | Replays chapters 1–2 at full speed; then twd-cli, recording, relay                      |
+| 3   | `/automate`   | Replays chapters 1–2 at full speed; then twd-cli, recording                             |
 | 4   | `/mocking`    | Runs mocked API scenarios: list, empty, 500, recovery, slow, POST (3 unlock the next)   |
 | 5   | `/real-app`   | Opens Bean & Leaf (`/shop`), runs one test, filters the sidebar to `shop`, Run Filtered |
 | 6   | `/ship`       | Clears the filter and presses Run All; proof, twd-ai skills, install                    |

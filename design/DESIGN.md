@@ -122,7 +122,7 @@ Spacing: gaps 8/12/16/24/32px; card padding 20–28px; section rhythm 56/72/80/9
 - `/`: Chapter 0 "Meet TWD". The hero has "Start the tour →", the install command and 4 fact cards.
 - `/first-test`: Chapter 1 "Your first test". HelloList demo ("hello" into a list).
 - `/speed`: Chapter 2 "Too fast?". TodoBoard demo with add, tick and delete; the reader sets Speed to Slow.
-- `/automate`: Chapter 3 "Automate it". The terminal replays `pnpm test:ci`, followed by feature rows for CLI, recording and relay.
+- `/automate`: Chapter 3 "Automate it". The terminal replays `pnpm test:ci`, followed by feature rows for CLI and recording.
 - `/mocking`: Chapter 4 "No backend? Mock it". TodoApi demo with mocked list, empty, 500, slow and POST responses.
 - `/real-app`: Chapter 5 "Test a real app". Bean & Leaf intro card plus the test groups.
 - `/shop`: Bean & Leaf shop (standalone). Catalog, cart, discount, checkout, order done, plus the floating tour card.

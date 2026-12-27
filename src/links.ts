@@ -13,7 +13,6 @@ export const links = {
   docsRecording: 'https://twd.dev/recording',
   docsCi: 'https://twd.dev/ci-execution',
   docsCoverage: 'https://twd.dev/coverage',
-  docsRelay: 'https://twd.dev/twd-relay',
   docsSkills: 'https://twd.dev/claude-plugin',
   twdRepo: 'https://github.com/BRIKEV/twd',
   twdAi: 'https://github.com/BRIKEV/twd-ai',
