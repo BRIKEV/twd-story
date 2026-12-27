@@ -119,17 +119,6 @@ const ciOutput = [
           <a :href="links.docsRecording" target="_blank" rel="noopener">Recording docs ↗</a>
         </div>
       </div>
-      <div class="feature">
-        <div>
-          <h2>Run by your agent</h2>
-          <p>
-            Connect the sidebar to <code>twd-relay</code>, a small WebSocket server, and an AI agent
-            or any script can run these tests in the browser you already have open, then read back
-            structured results: <code>npx twd-relay run</code>.
-          </p>
-          <a :href="links.docsRelay" target="_blank" rel="noopener">twd-relay docs ↗</a>
-        </div>
-      </div>
     </section>
   </article>
 </template>

@@ -19,7 +19,7 @@ pnpm test:ci    # run every chapter's tests headless (needs dev:ci running)
 
 - No `twd()` Vite plugin: it only applies to `vp dev`. `src/main.ts` calls
   `initTWD` from `twd-js/bundled` unconditionally, following the
-  [manual setup](https://twd.dev/getting-started#manual-setup-for-non-vite-projects).
+  [manual setup](https://twd.dev/frameworks#without-vite).
 - No `removeMockServiceWorker()`: the mocking chapters need `mock-sw.js` in
   `dist/`. `pnpm sw` copies it into `public/` before every dev run and build.
 - Host at a domain root (a subdomain is fine). `twd.visit()` and the service
@@ -74,7 +74,7 @@ or 402 is treated as the server talking.
 | 0   | `/`           | Meets the sidebar                                                                       |
 | 1   | `/first-test` | Runs one test that types "hello" into a list                                            |
 | 2   | `/speed`      | Sets Speed to Slow and watches a longer test                                            |
-| 3   | `/automate`   | Replays chapters 1–2 at full speed; then twd-cli, recording, relay                      |
+| 3   | `/automate`   | Replays chapters 1–2 at full speed; then twd-cli, recording                             |
 | 4   | `/mocking`    | Runs mocked API scenarios: list, empty, 500, recovery, slow, POST (3 unlock the next)   |
 | 5   | `/real-app`   | Opens Bean & Leaf (`/shop`), runs one test, filters the sidebar to `shop`, Run Filtered |
 | 6   | `/ship`       | Clears the filter and presses Run All; proof, twd-ai skills, install                    |
