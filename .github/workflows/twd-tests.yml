@@ -40,7 +40,7 @@ jobs:
         run: vp check
 
       - name: Install mock service worker
-        run: vp exec twd-js init public --save
+        run: vp exec twd-js init public
 
       - name: Start dev server
         run: |

@@ -70,7 +70,7 @@ jobs:
           "$DEST/bin/ffmpeg" -version | head -n 1
 
       - name: Install mock service worker
-        run: vp exec twd-js init public --save
+        run: vp exec twd-js init public
 
       # No coverage instrumentation needed for a recording: plain dev.
       - name: Start dev server

@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "pinia": "^4.0.3",
-    "twd-js": "^1.17.0",
+    "twd-js": "^1.19.0",
     "vue": "^3.5.42",
     "vue-router": "^5.3.1"
   },
