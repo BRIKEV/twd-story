@@ -159,7 +159,11 @@ claude plugin install twd@twd-ai</code></pre>
     <section class="finale">
       <h2>Try it in your app</h2>
       <pre class="snippet"><code>npm i -D twd-js
-npx twd-js init public</code></pre>
+
+// vite.config.ts
+import { twd } from 'twd-js/vite-plugin'
+
+plugins: [twd()]</code></pre>
       <p>
         Works with React, Vue, Angular, Solid, Astro, Nuxt, HTMX and vanilla JS, on Vite, Webpack or
         a CDN.
